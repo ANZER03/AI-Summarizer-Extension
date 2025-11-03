@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary View - Grok Summarizer</title>
+    <link rel="stylesheet" href="summary-view.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="summary-title">Loading Summary...</h1>
+            <div class="header-actions">
+                <button id="back-btn" title="Back to previous page">
+                    <svg viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                    Back
+                </button>
+                <button id="export-btn" title="Export as Markdown">
+                    <svg viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/>
+                    </svg>
+                    Export
+                </button>
+            </div>
+        </header>
+
+        <div class="metadata">
+            <div id="summary-date">Created: <span></span></div>
+            <div id="summary-group">Group: <span>None</span></div>
+        </div>
+
+        <div id="summary-content" class="summary-content">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Loading summary...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="summary-view.js" type="module"></script>
+</body>
+</html>

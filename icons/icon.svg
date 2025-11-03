@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="64" cy="64" r="60" fill="#2196F3"/>
+    
+    <!-- Speech bubble -->
+    <path d="M40 40h48c4.4 0 8 3.6 8 8v24c0 4.4-3.6 8-8 8H68l-12 12-12-12H40c-4.4 0-8-3.6-8-8V48c0-4.4 3.6-8 8-8z" 
+          fill="white"/>
+    
+    <!-- Sound waves -->
+    <g fill="white">
+        <path d="M88 52c4.4 0 8 3.6 8 8s-3.6 8-8 8"/>
+        <path d="M96 44c6.6 0 12 5.4 12 12s-5.4 12-12 12"/>
+    </g>
+    
+    <!-- Text symbol -->
+    <text x="64" y="64" 
+          font-family="Arial, sans-serif" 
+          font-size="24" 
+          fill="#2196F3"
+          text-anchor="middle" 
+          dominant-baseline="middle">Aa</text>
+</svg> 
