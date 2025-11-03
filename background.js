@@ -309,7 +309,7 @@ chrome.contextMenus.onClicked.addListener(async (info) => {
       chrome.notifications.create({
         type: 'basic',
         iconUrl: 'icons/icon48.png',
-        title: 'Grok Summarizer',
+        title: 'AI Summarizer',
         message: 'Summary generated successfully!',
         priority: 2
       });
@@ -323,7 +323,7 @@ chrome.contextMenus.onClicked.addListener(async (info) => {
       chrome.notifications.create({
         type: 'basic',
         iconUrl: 'icons/icon48.png',
-        title: 'Grok Summarizer Error',
+        title: 'AI Summarizer Error',
         message: error.message || "An unknown error occurred.",
         priority: 2
       });
@@ -467,4 +467,4 @@ chrome.runtime.onMessage.addListener((request, _sender, sendResponse) => {
   // Add more message handlers if needed
 });
 
-console.log("Grok Summarizer background script loaded.");
+console.log("AI Summarizer background script loaded.");
